@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "bazaarnotify",
+	"version": "${version}",
+	"name": "BazaarNotify",
+	"description": "Desktop notifications when your Hypixel SkyBlock Bazaar orders fill.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.bazaarnotify.BazaarNotifyClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "${minecraft_dep}",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
